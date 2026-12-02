@@ -1,3 +1,16 @@
+## 2.4.6 (2026-12-02)
+
+### Dependency updates
+
+- update dependency com.github.spotbugs.snom:spotbugs-gradle-plugin to v6.5.15 (#34) ([bbdc3](https://github.com/tomasbjerre/gradle-conventions/commit/bbdc3b16d3ded82) renovate[bot])  
+- update dependency gradle to v9.9.3 (#31) ([6dd48](https://github.com/tomasbjerre/gradle-conventions/commit/6dd480bf7c9a35e) renovate[bot])  
+- update plugin com.diffplug.spotless to v8.12.0 (#33) ([a177e](https://github.com/tomasbjerre/gradle-conventions/commit/a177e08ee95b940) renovate[bot])  
+- update dependency com.diffplug.spotless:spotless-plugin-gradle to v8.12.0 (#32) ([2c93c](https://github.com/tomasbjerre/gradle-conventions/commit/2c93cf1d6b14946) renovate[bot])  
+- update dependency gradle to v9.9.1 (#30) ([835e1](https://github.com/tomasbjerre/gradle-conventions/commit/835e1a9f75b2287) renovate[bot])  
+- update plugin com.diffplug.spotless to v8.11.0 (#29) ([e412d](https://github.com/tomasbjerre/gradle-conventions/commit/e412d73980f4624) renovate[bot])  
+- update dependency com.diffplug.spotless:spotless-plugin-gradle to v8.11.0 (#28) ([e8dc3](https://github.com/tomasbjerre/gradle-conventions/commit/e8dc316c7404c3d) renovate[bot])  
+- update dependency pmd to v7.29.0 (#27) ([215ad](https://github.com/tomasbjerre/gradle-conventions/commit/215aded957ce760) renovate[bot])  
+- update dependency gradle to v9.9.0 (#26) ([35572](https://github.com/tomasbjerre/gradle-conventions/commit/355723e68a1de2b) renovate[bot])  
 ## 2.4.5 (2026-10-30)
 
 ### Dependency updates
