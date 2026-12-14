@@ -176,6 +176,11 @@ task generatePmdRules {
         <exclude name="BooleanGetMethodName"/>
         <exclude name="FieldDeclarationsShouldBeAtStartOfClass"/>
         <exclude name="UnnecessaryLocalBeforeReturn"/>
+        <!-- New in PMD 7.29.0. Mandates declaring every local uninitialized at the top of its
+             block and assigning it afterwards - PMD's own docs call this "not a widely accepted
+             style and may be considered controversial", and it fights the declare-near-first-use,
+             final-local style used throughout these projects. -->
+        <exclude name="LocalVariableDeclarationShouldBeAtStartOfBlock"/>
     </rule>
 
     <rule ref="category/java/design.xml">
