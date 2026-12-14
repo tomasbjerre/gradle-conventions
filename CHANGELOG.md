@@ -1,3 +1,21 @@
+## 2.4.7 (2026-12-14)
+
+### Bug Fixes
+
+-  exclude new PMD rule LocalVariableDeclarationShouldBeAtStartOfBlock ([da939](https://github.com/tomasbjerre/gradle-conventions/commit/da939e0fd444db8) Tomas Bjerre)  
+
+### Dependency updates
+
+- update dependency pmd to v7.30.0 (#35) ([3ea80](https://github.com/tomasbjerre/gradle-conventions/commit/3ea805bf574d66e) renovate[bot])  
+### Other changes
+
+**Merge pull request #36 from tomasbjerre/fix/exclude-local-variable-declaration-start-of-block**
+
+* fix: exclude new PMD rule LocalVariableDeclarationShouldBeAtStartOfBlock 
+
+[37bd9](https://github.com/tomasbjerre/gradle-conventions/commit/37bd906d8d93fe1) Tomas Bjerre *2026-12-14 11:22:31*
+
+
 ## 2.4.6 (2026-12-02)
 
 ### Dependency updates
